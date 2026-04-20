@@ -1,0 +1,21 @@
+{
+  "name": "keto-backend",
+  "version": "1.0.0",
+  "description": "Keto — Portfolio tracker multi-chain read-only. Backend API.",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": ["crypto", "portfolio", "tracker", "ethereum", "bitcoin", "solana", "defi"],
+  "author": "oguilhermeleite",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "node-cache": "^5.1.2",
+    "express-rate-limit": "^7.4.0"
+  }
+}
